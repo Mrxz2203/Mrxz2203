@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=180&section=header&text=Gabriel%20García&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20yQA%20%7C%20React&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=180&section=header&text=Gabriel%20García&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20QA%20%7C%20Data%20Analyst&descAlignY=58&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=520&lines=Frontend+React+Developer+%40+Devdatep;Construyendo+aplicaciones+web+modernas;React+%2B+FastAPI+%2B+PostgreSQL;Aprendiendo+QA%3A+Postman%2C+Jira+y+GitLab+CI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=520&lines=Desarrollador+Full+Stack;QA%3A+Postman%2C+Jira+y+GitLab+CI;Datos%3A+SQL%2C+Python+y+ML+aplicado;React+%2B+FastAPI+%2B+PostgreSQL" alt="Typing SVG" />
 
 <br/>
 
@@ -16,11 +16,13 @@
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Egresado de la carrera de Ingenieria de Sistemas de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
-- 💼 **Frontend React Junior Developer y Co-Frontend Lead** en **Devdatep Consulting**, donde apoye en el desarrollo una intranet de reclutamiento (React, Vite, Tailwind, React Query, Axios, Recharts)
-- 🧠 Cree sistemas como **V-COGNI**, un clasificador de estilo cognitivo con eye-tracking (React + FastAPI + XGBoost)
-- 🎸 Implemente **Chord Companion**, una app de práctica musical con acordes sincronizados al audio
-- 🧪 Nuevo perfil **QA**: Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
+- 🎓 Ingeniero de Sistemas egresado de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
+- 🚀 Perfil **Full Stack**, con enfoque en **QA** y **análisis de datos**
+- 💼 **Frontend React Junior Developer y Co-Frontend Lead** en **Devdatep Consulting**, donde desarrollo una intranet de reclutamiento (React, Vite, Tailwind, React Query, Axios, Recharts)
+- 🧠 Autor de **V-COGNI**, un clasificador de estilo cognitivo con eye-tracking (React + FastAPI + XGBoost)
+- 🎸 Construyendo **Chord Companion**, una app de práctica musical con acordes sincronizados al audio
+- 🧪 **QA:** Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
+- 📊 **Datos:** SQL, Python y ML aplicado (XGBoost y MediaPipe en V-COGNI), además de dashboards con Recharts
 - 🌐 Explorando frameworks más allá de React: **Vue**, **Flutter** y **Astro**
 - 📍 Basado en **Lima, Perú**
 
