@@ -16,11 +16,11 @@
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Ingeniero de Sistemas egresado de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
-- 💼 **Frontend React Junior Developer y Co-Frontend Lead** en **Devdatep Consulting**, donde desarrollo una intranet de reclutamiento (React, Vite, Tailwind, React Query, Axios, Recharts)
-- 🧠 Autor de **V-COGNI**, un clasificador de estilo cognitivo con eye-tracking (React + FastAPI + XGBoost)
-- 🎸 Construyendo **Chord Companion**, una app de práctica musical con acordes sincronizados al audio
-- 🧪 Ampliando mi perfil hacia **QA**: Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
+- 🎓 Egresado de la carrera de Ingenieria de Sistemas de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
+- 💼 **Frontend React Junior Developer y Co-Frontend Lead** en **Devdatep Consulting**, donde apoye en el desarrollo una intranet de reclutamiento (React, Vite, Tailwind, React Query, Axios, Recharts)
+- 🧠 Cree sistemas como **V-COGNI**, un clasificador de estilo cognitivo con eye-tracking (React + FastAPI + XGBoost)
+- 🎸 Implemente **Chord Companion**, una app de práctica musical con acordes sincronizados al audio
+- 🧪 Nuevo perfil **QA**: Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
 - 🌐 Explorando frameworks más allá de React: **Vue**, **Flutter** y **Astro**
 - 📍 Basado en **Lima, Perú**
 
