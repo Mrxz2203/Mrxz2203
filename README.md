@@ -151,7 +151,7 @@ Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeli
 
 <div align="center">
 
-*"El código es como el humor: si tienes que explicarlo, es palta."*
+*"En esta era de la IA, lo mejor es adaptarse y ver por más tokens."*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=100&section=footer"/>
 
