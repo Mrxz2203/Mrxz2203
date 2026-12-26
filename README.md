@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=180&section=header&text=Gabriel%20García&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20QA%20%7C%20Data%20Analyst&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=180&section=header&text=Gabriel%20Garcia&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20QA%20%7C%20Data%20Analyst&descAlignY=58&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=520&lines=Desarrollador+Full+Stack;QA%3A+Postman%2C+Jira+y+GitLab+CI;Datos%3A+SQL%2C+Python+y+ML+aplicado;React+%2B+FastAPI+%2B+PostgreSQL" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0891B2&center=true&vCenter=true&width=520&lines=Desarrollador+Web;QA%3A+Postman%2C+Jira+y+GitLab+CI;Datos%3A+SQL%2C+Python+y+ML+aplicado;React+%2B+FastAPI+%2B+PostgreSQL" alt="Typing SVG" />
 
 <br/>
 
@@ -16,10 +16,9 @@
 
 ##  Sobre mí
 
--  Ingeniero de Sistemas egresado de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
--  **QA:** Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
--  **Datos:** SQL, Python y ML aplicado (XGBoost y MediaPipe en V-COGNI), además de dashboards con Recharts
--  Explorando frameworks más allá de React: **Vue**, **Flutter** y **Astro**
+-  Bachiller en Ingenieria de Sistemas de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
+-  **QA:** Domino Postman como Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium.
+-  **Datos:** SQL, Python y ML aplicado (XGBoost y MediaPipe en V-COGNI).
 -  **Lima, Perú**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
@@ -147,7 +146,7 @@ Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeli
 
 <div align="center">
 
-*"En esta era de la IA, lo mejor es adaptarse y ver por más tokens."*
+*"En esta era de la IA, lo mejor es adaptarse y conusmir tokens como una Oguri Cap."*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=100&section=footer"/>
 
