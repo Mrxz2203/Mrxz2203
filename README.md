@@ -14,21 +14,17 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## 🧑‍💻 Sobre mí
+##  Sobre mí
 
-- 🎓 Ingeniero de Sistemas egresado de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
-- 🚀 Perfil **Full Stack**, con enfoque en **QA** y **análisis de datos**
-- 💼 **Frontend React Junior Developer y Co-Frontend Lead** en **Devdatep Consulting**, donde desarrollo una intranet de reclutamiento (React, Vite, Tailwind, React Query, Axios, Recharts)
-- 🧠 Autor de **V-COGNI**, un clasificador de estilo cognitivo con eye-tracking (React + FastAPI + XGBoost)
-- 🎸 Construyendo **Chord Companion**, una app de práctica musical con acordes sincronizados al audio
-- 🧪 **QA:** Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
-- 📊 **Datos:** SQL, Python y ML aplicado (XGBoost y MediaPipe en V-COGNI), además de dashboards con Recharts
-- 🌐 Explorando frameworks más allá de React: **Vue**, **Flutter** y **Astro**
-- 📍 Basado en **Lima, Perú**
+-  Ingeniero de Sistemas egresado de la **Universidad Peruana de Ciencias Aplicadas (UPC)**
+-  **QA:** Postman + Newman, pipelines en GitLab CI, Jira (Scrum) y Selenium
+-  **Datos:** SQL, Python y ML aplicado (XGBoost y MediaPipe en V-COGNI), además de dashboards con Recharts
+-  Explorando frameworks más allá de React: **Vue**, **Flutter** y **Astro**
+-  **Lima, Perú**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## 🛠️ Tech Stack
+## Stack actual
 
 <div align="center">
 
@@ -46,13 +42,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## 🚀 Proyectos destacados
+##  Proyectos destacados
 
 <table>
 <tr>
 <td width="50%">
 
-### 🧠 [V-COGNI](https://github.com/Mrxz2203/mediacogni-front)
+###  [V-COGNI](https://github.com/Mrxz2203/mediacogni-front)
 Clasificador de estilo cognitivo (Visual/Verbal) con cuestionarios, eye-tracking en tiempo real y validación cruzada. Desarrollé el rol de administrador de punta a punta.
 
 `React` `FastAPI` `PostgreSQL` `MediaPipe` `XGBoost`
@@ -60,7 +56,7 @@ Clasificador de estilo cognitivo (Visual/Verbal) con cuestionarios, eye-tracking
 </td>
 <td width="50%">
 
-### 🎵 Chord Companion *(en desarrollo)*
+###  Chord Companion 
 App de práctica musical: hoja de acordes sincronizada con el audio, loop de secciones A-B, control de tempo y metrónomo.
 
 `React` `TypeScript` `Vite` `Tailwind` `Zustand` `Tone.js`
@@ -70,7 +66,7 @@ App de práctica musical: hoja de acordes sincronizada con el audio, loop de sec
 <tr>
 <td width="50%">
 
-### ✅ HelpTask
+###  HelpTask
 Tablero Kanban con persistencia en localStorage, tema centralizado y mejoras de accesibilidad.
 
 `React` `Vite` `CSS`
@@ -78,7 +74,7 @@ Tablero Kanban con persistencia en localStorage, tema centralizado y mejoras de 
 </td>
 <td width="50%">
 
-### 🎸 SelfGuitar
+###  SelfGuitar
 App de referencia para guitarra con categorías de canciones, hooks personalizados, carrusel con crossfade y scroll-reveal.
 
 `React` `Vite` `Tailwind CSS`
@@ -88,7 +84,7 @@ App de referencia para guitarra con categorías de canciones, hooks personalizad
 <tr>
 <td width="50%">
 
-### 🐴 [SearUma](https://github.com/Mrxz2203/proyecto-searuma)
+###  [SearUma](https://github.com/Mrxz2203/proyecto-searuma)
 Buscador de personajes de *Uma Musume* con traducción automática y animaciones Hero. [Ver demo →](https://proyecto-searuma.vercel.app)
 
 `Flutter` `Dart`
@@ -96,7 +92,7 @@ Buscador de personajes de *Uma Musume* con traducción automática y animaciones
 </td>
 <td width="50%">
 
-### 🍽️ [Shimbaru](https://github.com/Mrxz2203/shimbaru-project)
+###  [Shimbaru](https://github.com/Mrxz2203/shimbaru-project)
 Landing page para restaurante peruano-nikkei con animaciones on-scroll y reservas por WhatsApp. [Ver demo →](https://shimbaru-project.vercel.app/)
 
 `React` `Vite` `Tailwind CSS`
@@ -106,7 +102,7 @@ Landing page para restaurante peruano-nikkei con animaciones on-scroll y reserva
 <tr>
 <td width="50%">
 
-### 🌐 [Portafolio personal](https://github.com/Mrxz2203/portafolio-personal)
+###  [Portafolio personal](https://github.com/Mrxz2203/portafolio-personal)
 Sitio personal en Vue con secciones sobre mis intereses, proyectos y pasatiempos. [Ver demo →](https://kiseki-green-gab.vercel.app/)
 
 `Vue` `CSS`
@@ -114,7 +110,7 @@ Sitio personal en Vue con secciones sobre mis intereses, proyectos y pasatiempos
 </td>
 <td width="50%">
 
-### 🧪 Prácticas de QA
+###  Prácticas de QA
 Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeline de GitLab CI, más proyecto Scrum de práctica en Jira.
 
 `Postman` `Newman` `GitLab CI` `Jira`
@@ -125,15 +121,15 @@ Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeli
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## 🌱 Aprendiendo ahora
+## Por ahora, estoy optimizando mis conocimientos:
 
-- 🧪 QA: diseño de casos de prueba, Selenium y Playwright/Cypress
-- 🗄️ SQL básico
-- 📱 Flutter (Riverpod, Drift y buenas prácticas de arquitectura)
+-  QA: diseño de casos de prueba, Selenium y Playwright/Cypress
+-  Consultas de datos
+-  Frameworks como Astro y Flutter
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## 📊 GitHub Stats
+## Stats de Github
 
 <div align="center">
 
