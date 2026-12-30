@@ -120,10 +120,10 @@ Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeli
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
 
-## Por ahora, estoy optimizando mis conocimientos:
+## Por ahora, estoy actualizandome:
 
--  QA: diseño de casos de prueba, Selenium y Playwright/Cypress
--  Consultas de datos
+-  QA: diseño de casos de prueba en Selenium 
+-  Consultas de datos mediante NocoDB y SQL
 -  Frameworks como Astro y Flutter
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2"/>
@@ -146,7 +146,7 @@ Colección de pruebas de API en Postman ejecutada con Newman dentro de un pipeli
 
 <div align="center">
 
-*"En esta era de la IA, lo mejor es adaptarse y conusmir tokens como una Oguri Cap."*
+*"En esta era de la IA, lo mejor es adaptarse y consumir tokens como una Oguri Cap."*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=100&section=footer"/>
 
